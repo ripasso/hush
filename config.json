@@ -1,0 +1,8 @@
+{
+  "hotkey": "<cmd>+<shift>+h",
+  "model_size": "tiny",
+  "save_dir": "~/hush",
+  "max_history": 500,
+  "stop_after_silence_sec": 1.5,
+  "overlay_duration_ms": 2000
+}
