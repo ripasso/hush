@@ -19,7 +19,8 @@ SAMPLE_RATE = 16000
 CHANNELS = 1
 DTYPE = "int16"
 
-
+#maybe we can change the cpu into gpu in the future 
+#self.model = WhisperModel(model_size, device="cuda", compute_type="float16")
 class Transcriber:
     def __init__(self, model_size: str = "tiny", device: str = "cpu", compute_type: str = "int8"):
         self.model = WhisperModel(model_size, device=device, compute_type=compute_type)
