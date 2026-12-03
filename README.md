@@ -32,7 +32,7 @@ Here's a real run of the transcription step on a 3-second clip with the default 
 transcript: 'Hush turns my voice into text, fully afflying.'   0.78s
 ```
 
-It heard "offline" as "afflying". That's the speed-versus-accuracy trade-off of the 75 MB `tiny` model. Setting `"model_size": "base"` or `"small"` in `config.json` fixes slips like this, at the cost of a slower transcription.
+It heard "offline" as "afflying". That is the speed-versus-accuracy trade-off of the smallest (`tiny`) model. Setting `"model_size": "base"` or `"small"` in `config.json` fixes slips like this, at the cost of a slower transcription.
 
 ## How it works
 
