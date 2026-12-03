@@ -4,7 +4,6 @@ Uses pyperclip to set clipboard content, then simulates the paste shortcut
 for the current OS (Ctrl+V on Linux/Windows, Cmd+V on macOS).
 """
 
-import sys
 import time
 import platform
 

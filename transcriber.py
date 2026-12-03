@@ -7,6 +7,8 @@ On first run, faster-whisper downloads the selected model size from HuggingFace.
 Supported sizes: tiny, tiny.en, base, base.en, small, small.en, medium, medium.en.
 """
 
+from __future__ import annotations
+
 import tempfile
 import wave
 import os

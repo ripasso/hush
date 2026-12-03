@@ -8,18 +8,20 @@ The window fades out and destroys itself after overlay_duration_ms once recordin
 is done.
 """
 
+import platform
 import tkinter as tk
 
 
 class Overlay:
-    def __init__(self, overlay_duration_ms: int = 2000):
-        self.root = tk.Tk()
+    def __init__(self, root: tk.Tk, overlay_duration_ms: int = 2000):
+        self.root = tk.Toplevel(root)
         self.root.overrideredirect(True)
         self.root.attributes("-topmost", True)
         self.root.attributes("-alpha", 0.85)
 
         self.root.configure(bg="#1a1a1a")
-        self.root.wm_attributes("-transparentcolor", "#1a1a1a")
+        if platform.system() == "Windows":
+            self.root.wm_attributes("-transparentcolor", "#1a1a1a")
 
         width, height = 420, 120
         screen_w = self.root.winfo_screenwidth()
@@ -89,7 +91,6 @@ class Overlay:
 
     def is_alive(self) -> bool:
         try:
-            self.root.winfo_exists()
-            return True
+            return bool(self.root.winfo_exists())
         except tk.TclError:
             return False
